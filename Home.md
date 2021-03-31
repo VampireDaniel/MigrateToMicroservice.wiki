@@ -1,5 +1,4 @@
-Welcome to the MigrateToMicroservice wiki! here are my thoughts and experience that how to split and migrate a big, complicated application to 
-Microservice
+Welcome to the MigrateToMicroservice wiki! Will share my thoughts and experiences that how to split and migrate a big, complicated monolith application into microservice
 
 
 ## Previous Status
