@@ -3,12 +3,12 @@ Welcome to the MigrateToMicroservice wiki! Will share my thoughts and experience
 
 ## Previous Status
 
-stand-alone Monolith applicaiotn
+stand-alone Monolithic application
 
 
 ## Current Status
 
-distributed Monolith applicaiotn
+distributed Monolithic application
 
 
 ## Pain Point
@@ -16,3 +16,5 @@ distributed Monolith applicaiotn
 
 
 ## How to move to next stage
+
+
